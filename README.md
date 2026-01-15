@@ -16,11 +16,11 @@
 - **CSI – Inventário de Sensibilização Central**  
   👉 https://pt.scribd.com/document/474140069/Inventario-de-Sensibilizacao-Central
 
-- **WHOQOL-BREF - Instrumento Breve de Avaliação de Qualidade de Vida da OMS**
+- **WHOQOL-BREF - Instrumento Breve de Avaliação de Qualidade de Vida da OMS**  
   👉 https://pt.scribd.com/document/657162277/Questionario-Whoqol-bref
 
-- **EHP-30 - Questionário de Qualidade de Vida Associada à Endometriose**
+- **EHP-30 - Questionário de Qualidade de Vida Associada à Endometriose**  
   👉 https://pt.scribd.com/document/728933524/Questionario-Endometriose-baseado-no-EHP-30-1
 
-- **FPS-R - Escala de Faces para Mensuração do Nível de Dor**
+- **FPS-R - Escala de Faces para Mensuração do Nível de Dor**  
   👉 https://pt.scribd.com/document/326994572/FACES-Pain-Scale
